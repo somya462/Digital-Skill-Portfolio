@@ -1,0 +1,8 @@
+# Hide our secret password file from GitHub
+config.txt
+
+# Hide compiled Java files we don't need to share
+*.class
+
+# Hide generated text files
+portfolio_*.txt
