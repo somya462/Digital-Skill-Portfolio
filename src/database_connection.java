@@ -17,7 +17,7 @@ public class database_connection {
             }
 
             Connection con = DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/java",
+                "jdbc:mysql://127.0.0.1:3306/digitalskillportfolio",
                 "root",
                 dbPassword
             );
